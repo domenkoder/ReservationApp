@@ -1,0 +1,62 @@
+<resources>
+    <string name="app_name">Moj IT Servis</string>
+
+    <!-- MainActivity -->
+    <string name="title_choose_device">Izberite napravo za servis</string>
+    <string name="subtitle_choose_device">Kliknite na napravo, ki jo želite poslati na popravilo ali pregled.</string>
+    <string name="device_computer">Računalnik</string>
+    <string name="desc_computer">Namizni ali prenosni računalnik, delovna postaja</string>
+    <string name="device_phone">Telefon</string>
+    <string name="desc_phone">Pametni telefon ali tablični računalnik</string>
+    <string name="device_printer">Tiskalnik</string>
+    <string name="desc_printer">Laserski, črnilni ali multifunkcijski tiskalnik</string>
+
+    <!-- RezervacijaActivity -->
+    <string name="title_reservation_form">Rezervacija termina: %1$s</string>
+    <string name="section_contact_info">Kontaktni podatki</string>
+    <string name="hint_full_name">Ime in priimek</string>
+    <string name="hint_email">E-poštni naslov</string>
+    <string name="hint_phone">Telefonska številka</string>
+
+    <string name="section_service_info">Podatki o servisu</string>
+    <string name="label_service_type">Vrsta posega:</string>
+    <string name="hint_issue_description">Opis težave ali zahtevka&#8230;</string>
+
+    <string name="section_datetime">Datum in ura termina</string>
+    <string name="label_select_date">Datum: Nije izbran</string>
+    <string name="label_select_time">Ura: Nije izbrana</string>
+    <string name="btn_select_date">Izberi datum</string>
+    <string name="btn_select_time">Izberi uro</string>
+
+    <string name="section_contact_method">Želen način kontakta</string>
+    <string name="contact_email">E-pošta</string>
+    <string name="contact_call">Telefonski klic</string>
+    <string name="contact_sms">SMS</string>
+
+    <string name="btn_confirm_reservation">POTRDI REZERVACIJO</string>
+
+    <!-- Spinner Array -->
+    <string-array name="array_service_types">
+        <item>Diagnostika</item>
+        <item>Popravilo</item>
+        <item>Nadgradnja</item>
+        <item>Drugo</item>
+    </string-array>
+
+    <!-- Toast & Dialog Messages -->
+    <string name="toast_contact_method_changed">Izbran način kontakta: %1$s</string>
+    <string name="toast_reservation_submitted">Rezervacija je bila uspešno oddana!</string>
+
+    <!-- Validation Errors -->
+    <string name="error_field_required">To polje je obvezno</string>
+    <string name="error_select_date">Prosimo, izberite datum termina</string>
+    <string name="error_select_time">Prosimo, izberite uro termina</string>
+    <string name="error_date_past">Izbrani datum in ura ne smeta biti v preteklosti</string>
+    <string name="error_select_contact">Prosimo, izberite način kontakta</string>
+
+    <!-- Dialog Strings -->
+    <string name="dialog_title_summary">Povzetek rezervacije</string>
+    <string name="dialog_btn_confirm">POTRDI</string>
+    <string name="dialog_btn_cancel">PREKLIČI</string>
+    <string name="dialog_summary_format">Naprava: %1$s\nVrsta posega: %2$s\nNaročnik: %3$s\nE-pošta: %4$s\nTelefon: %5$s\nDatum: %6$s\nUra: %7$s\nNačin kontakta: %8$s\n\nOpis težave:\n%9$s</string>
+</resources>
