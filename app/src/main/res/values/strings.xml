@@ -23,8 +23,10 @@
     <string name="hint_issue_description">Opis težave ali zahtevka&#8230;</string>
 
     <string name="section_datetime">Datum in ura termina</string>
-    <string name="label_select_date">Datum: Nije izbran</string>
-    <string name="label_select_time">Ura: Nije izbrana</string>
+    <string name="label_select_date">Datum: Ni izbran</string>
+    <string name="label_select_time">Ura: Ni izbrana</string>
+    <string name="label_select_date_formatted">Datum: %1$s</string>
+    <string name="label_select_time_formatted">Ura: %1$s</string>
     <string name="btn_select_date">Izberi datum</string>
     <string name="btn_select_time">Izberi uro</string>
 

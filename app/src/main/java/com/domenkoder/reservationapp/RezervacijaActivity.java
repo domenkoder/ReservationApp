@@ -163,14 +163,14 @@ public class RezervacijaActivity extends AppCompatActivity {
     private void updateDateDisplay() {
         if (isDateSelected) {
             String dateStr = String.format(Locale.getDefault(), "%02d. %02d. %d", selectedDay, selectedMonth + 1, selectedYear);
-            tvSelectedDate.setText(String.format("Datum: %s", dateStr));
+            tvSelectedDate.setText(getString(R.string.label_select_date_formatted, dateStr));
         }
     }
 
     private void updateTimeDisplay() {
         if (isTimeSelected) {
             String timeStr = String.format(Locale.getDefault(), "%02d:%02d", selectedHour, selectedMinute);
-            tvSelectedTime.setText(String.format("Ura: %s", timeStr));
+            tvSelectedTime.setText(getString(R.string.label_select_time_formatted, timeStr));
         }
     }
 
