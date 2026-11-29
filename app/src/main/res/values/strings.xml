@@ -1,39 +1,53 @@
 <resources>
-    <string name="app_name">Moj IT Servis</string>
+    <string name="app_name">Moj IT servis</string>
 
     <!-- MainActivity -->
-    <string name="title_choose_device">Izberite napravo za servis</string>
-    <string name="subtitle_choose_device">Kliknite na napravo, ki jo želite poslati na popravilo ali pregled.</string>
+    <string name="main_title">Izberite napravo</string>
+    <string name="main_subtitle">Za katero napravo potrebujete servis?</string>
     <string name="device_computer">Računalnik</string>
-    <string name="desc_computer">Namizni ali prenosni računalnik, delovna postaja</string>
+    <string name="desc_computer">Diagnostika, popravilo ali nadgradnja</string>
     <string name="device_phone">Telefon</string>
-    <string name="desc_phone">Pametni telefon ali tablični računalnik</string>
+    <string name="desc_phone">Pregled in odprava napak</string>
     <string name="device_printer">Tiskalnik</string>
-    <string name="desc_printer">Laserski, črnilni ali multifunkcijski tiskalnik</string>
+    <string name="desc_printer">Pomoč pri tiskanju in vzdrževanju</string>
+    <string name="info_reservation_title">Kako poteka rezervacija?</string>
+    <string name="info_reservation_desc">Izberite napravo, izpolnite obrazec in potrdite zahtevek.</string>
 
     <!-- RezervacijaActivity -->
-    <string name="title_reservation_form">Rezervacija termina: %1$s</string>
-    <string name="section_contact_info">Kontaktni podatki</string>
+    <string name="header_rezervacija_title">Rezervacija • %1$s</string>
+    <string name="section_contact_title">Kontaktni podatki</string>
+    <string name="section_contact_subtitle">Vnesite podatke za rezervacijo termina.</string>
+    <string name="label_full_name">IME IN PRIIMEK</string>
+    <string name="label_email">E-POŠTNI NASLOV</string>
+    <string name="label_phone">TELEFON</string>
+    <string name="label_service_type">VRSTA POSEGA</string>
+    <string name="label_issue_description">OPIS TEŽAVE</string>
+    <string name="form_footer_hint">Nadaljujte spodaj: termin in način kontakta.</string>
+
     <string name="hint_full_name">Ime in priimek</string>
     <string name="hint_email">E-poštni naslov</string>
     <string name="hint_phone">Telefonska številka</string>
-
-    <string name="section_service_info">Podatki o servisu</string>
-    <string name="label_service_type">Vrsta posega:</string>
     <string name="hint_issue_description">Opis težave ali zahtevka&#8230;</string>
 
-    <string name="section_datetime">Datum in ura termina</string>
-    <string name="label_select_date">Datum: Ni izbran</string>
-    <string name="label_select_time">Ura: Ni izbrana</string>
-    <string name="label_select_date_formatted">Datum: %1$s</string>
-    <string name="label_select_time_formatted">Ura: %1$s</string>
-    <string name="btn_select_date">Izberi datum</string>
-    <string name="btn_select_time">Izberi uro</string>
+    <string name="default_full_name">Ana Novak</string>
+    <string name="default_email">ana.novak@example.si</string>
+    <string name="default_phone">031 555 123</string>
+    <string name="default_issue">Računalnik se ob zagonu po nekaj minutah izklopi.</string>
+    <string name="default_date">03. 12. 2026</string>
+    <string name="default_time">14:30</string>
 
-    <string name="section_contact_method">Želen način kontakta</string>
+    <string name="section_datetime_title">Termin obiska</string>
+    <string name="section_datetime_subtitle">Izberite datum in uro.</string>
+    <string name="label_date">DATUM</string>
+    <string name="label_time">URA</string>
+
+    <string name="section_contact_method_title">Način kontakta</string>
     <string name="contact_email">E-pošta</string>
     <string name="contact_call">Telefonski klic</string>
     <string name="contact_sms">SMS</string>
+
+    <string name="info_note_title">Opomba</string>
+    <string name="info_note_desc">Rezervacija je demonstracijska, podatki se ne pošljejo servisu.</string>
 
     <string name="btn_confirm_reservation">POTRDI REZERVACIJO</string>
 
@@ -45,20 +59,26 @@
         <item>Drugo</item>
     </string-array>
 
-    <!-- Toast & Dialog Messages -->
+    <!-- Dialog Strings -->
+    <string name="dialog_summary_title">Potrditev zahtevka</string>
+    <string name="dialog_summary_device_service">%1$s • %2$s</string>
+    <string name="dialog_summary_datetime">%1$s ob %2$s</string>
+    <string name="dialog_summary_contact_method">Način kontakta: %1$s</string>
+    <string name="dialog_summary_question">Želite potrditi rezervacijo?</string>
+    <string name="dialog_btn_confirm">POTRDI</string>
+    <string name="dialog_btn_cancel">PREKLIČI</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_back">Nazaj</string>
+    <string name="cd_next">Naprej</string>
+    <string name="cd_chevron">Spremeni</string>
+
+    <!-- Toast & Errors -->
     <string name="toast_contact_method_changed">Izbran način kontakta: %1$s</string>
     <string name="toast_reservation_submitted">Rezervacija je bila uspešno oddana!</string>
-
-    <!-- Validation Errors -->
     <string name="error_field_required">To polje je obvezno</string>
     <string name="error_select_date">Prosimo, izberite datum termina</string>
     <string name="error_select_time">Prosimo, izberite uro termina</string>
     <string name="error_date_past">Izbrani datum in ura ne smeta biti v preteklosti</string>
     <string name="error_select_contact">Prosimo, izberite način kontakta</string>
-
-    <!-- Dialog Strings -->
-    <string name="dialog_title_summary">Povzetek rezervacije</string>
-    <string name="dialog_btn_confirm">POTRDI</string>
-    <string name="dialog_btn_cancel">PREKLIČI</string>
-    <string name="dialog_summary_format">Naprava: %1$s\nVrsta posega: %2$s\nNaročnik: %3$s\nE-pošta: %4$s\nTelefon: %5$s\nDatum: %6$s\nUra: %7$s\nNačin kontakta: %8$s\n\nOpis težave:\n%9$s</string>
 </resources>

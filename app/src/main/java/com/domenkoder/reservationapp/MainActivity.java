@@ -2,7 +2,6 @@ package com.domenkoder.reservationapp;
 
 import android.content.Intent;
 import android.os.Bundle;
-import android.view.View;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -22,22 +21,13 @@ public class MainActivity extends AppCompatActivity {
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
+            v.setPadding(0, systemBars.top, 0, systemBars.bottom);
             return insets;
         });
 
-        View.OnClickListener computerClickListener = v -> openReservation(getString(R.string.device_computer));
-        View.OnClickListener phoneClickListener = v -> openReservation(getString(R.string.device_phone));
-        View.OnClickListener printerClickListener = v -> openReservation(getString(R.string.device_printer));
-
-        findViewById(R.id.card_computer).setOnClickListener(computerClickListener);
-        findViewById(R.id.img_computer).setOnClickListener(computerClickListener);
-
-        findViewById(R.id.card_phone).setOnClickListener(phoneClickListener);
-        findViewById(R.id.img_phone).setOnClickListener(phoneClickListener);
-
-        findViewById(R.id.card_printer).setOnClickListener(printerClickListener);
-        findViewById(R.id.img_printer).setOnClickListener(printerClickListener);
+        findViewById(R.id.card_computer).setOnClickListener(v -> openReservation(getString(R.string.device_computer)));
+        findViewById(R.id.card_phone).setOnClickListener(v -> openReservation(getString(R.string.device_phone)));
+        findViewById(R.id.card_printer).setOnClickListener(v -> openReservation(getString(R.string.device_printer)));
     }
 
     private void openReservation(String deviceName) {
